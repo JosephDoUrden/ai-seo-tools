@@ -124,7 +124,8 @@ After implementing fixes, verify with:
 3. Google Rich Results Test
 4. Schema.org validator
 5. SEO browser extensions
-6. Use an AI SEO Visibility tool like [RivalSee](https://www.rivalsee.com) to benchmark your current visibility on ChatGPT etc and watch your AI mentions grow.
+6. Run a CLI audit with [vercel-seo-audit](https://github.com/JosephDoUrden/vercel-seo-audit) to catch redirect traps, canonical mismatches, missing structured data, and other technical SEO issues in Next.js/Vercel sites
+7. Use an AI SEO Visibility tool like [RivalSee](https://www.rivalsee.com) to benchmark your current visibility on ChatGPT etc and watch your AI mentions grow.
 
 ## License
 
